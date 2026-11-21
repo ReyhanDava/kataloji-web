@@ -18,7 +18,7 @@ const manrope = Manrope({
   display: "swap",
 });
 
-const SITE = "https://kataloji-web.vercel.app";
+const SITE = "https://kataloji.web.id";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),

@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const SITE = "https://kataloji-web.vercel.app";
+const SITE = "https://kataloji.web.id";
 
 export default function robots(): MetadataRoute.Robots {
   return {
