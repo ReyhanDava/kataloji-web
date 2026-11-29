@@ -113,18 +113,10 @@ export const MENU_FULL: MenuCat[] = [
         ],
       },
       {
-        title: "Artisan Tea",
-        items: [
-          { name: "Summer", price: 32, img: "/assets/menu-items/summer.jpg", desc: "hibiscus, chamomile, apple bits" },
-          { name: "Cosmopolitan", price: 32, img: "/assets/menu-items/cosmopolitan.jpg", desc: "cranberry, goji berry, apple bits, mint leaves" },
-        ],
-      },
-      {
         title: "Mocktail",
         items: [
           { name: "Summer Flamingo", price: 28, img: "/assets/menu-items/summer-flamingo.jpg" },
           { name: "Shining Yellow", price: 28, img: "/assets/menu-items/shining-yellow.jpg" },
-          { name: "Beach Please", price: 30, img: "/assets/menu-items/beach-please.jpg" },
           { name: "Velvet Hibiscus", price: 30, img: "/assets/menu-items/velvet-hibiscus.jpg" },
         ],
       },
@@ -132,7 +124,7 @@ export const MENU_FULL: MenuCat[] = [
         title: "Choco",
         items: [
           { name: "Chocolate", price: 30, img: "/assets/menu-items/chocolate.jpg" },
-          { name: "Chocolate Mint", price: 32, img: "/assets/menu-items/chocolate-mint.jpg" },
+          { name: "Chocolate Mint", price: 32, img: "/assets/menu-items/chocolate.jpg" },
           { name: "Chocolate Pistachio", price: 32, img: "/assets/menu-items/chocolate-pistachio.jpg" },
         ],
       },
